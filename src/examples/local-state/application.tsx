@@ -7,8 +7,6 @@ import { ColorWidgetWrong } from './components/color-widget';
 function Application() {
   // ANTI-PATTERN: All widget state is lifted to the parent
   // Even though these widgets are completely independent!
-  const [text, setText] = useState('');
-  const [color, setColor] = useState('#3b82f6');
 
   // Every widget needs its own set of handlers
 
@@ -33,9 +31,9 @@ function Application() {
       <section className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
         <CounterWidget />
 
-        <TextWidgetWrong text={text} onTextChange={setText} />
+        <TextWidgetWrong />
 
-        <ColorWidgetWrong color={color} onColorChange={setColor} />
+        <ColorWidgetWrong />
       </section>
 
       <section className="rounded-md bg-slate-100 p-6 dark:bg-slate-800">

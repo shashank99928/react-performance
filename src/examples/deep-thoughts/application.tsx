@@ -12,6 +12,7 @@ import { createThought } from './utilities/create-thought';
 import { initialThoughts } from './utilities/initial-thoughts';
 
 function Application() {
+  // moving it down the array
   const [thoughts, setThoughts] = useState<DeepThought[]>(initialThoughts);
 
   function addThought(content: string) {
@@ -28,7 +29,6 @@ function Application() {
 
     setThoughts(thoughts.map((t) => (t.id === id ? updatedThought : t)));
   }
-
   function deleteThought(id: string) {
     setThoughts(thoughts.filter((t) => t.id !== id));
   }

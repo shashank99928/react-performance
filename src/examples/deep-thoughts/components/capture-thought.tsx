@@ -15,7 +15,6 @@ export const CaptureThought = ({ onSubmit }: CaptureThoughtProps) => {
         className="flex gap-4"
         onSubmit={(e) => {
           e.preventDefault();
-
           onSubmit(draftThought);
         }}
       >
